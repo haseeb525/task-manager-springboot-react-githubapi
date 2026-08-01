@@ -115,13 +115,10 @@ cd task-manager
    ```bash
    cd task-manager-backend
    ```
-2. Configure credentials in `src/main/resources/application.properties` if your MySQL root password differs:
-   ```properties
-   spring.datasource.url=jdbc:mysql://localhost:3306/task_manager_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
-   spring.datasource.username=root
-   spring.datasource.password=root
-   spring.jpa.hibernate.ddl-auto=update
-   spring.jpa.show-sql=true
+2. Configure credentials in `src/main/java/com/iqtechnologies/taskmanager/config/DatabaseConfig.java` if your MySQL root password differs:
+   ``` credentials
+    private static final String DB_USERNAME = "root";
+    private static final String DB_PASSWORD = "root";
    ```
 3. Run using the Maven Wrapper:
    ```bash
