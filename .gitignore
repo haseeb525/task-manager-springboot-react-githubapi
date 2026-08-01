@@ -1,0 +1,50 @@
+# ==========================================
+# Environment & System / OS
+# ==========================================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
+
+# Secrets & Local Configurations
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ==========================================
+# Backend (Java / Spring Boot / Maven)
+# ==========================================
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/hs_err_pid*
+replay_pid*
+
+# ==========================================
+# Frontend (React / Node / Vite)
+# ==========================================
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
